@@ -52,3 +52,4 @@ espera 2,5 s por si la abre el juego.
   `DisplayMemoryStats = 1` en `plugins/GTAIV.EFLC.FusionFix.ini` (copias `.bak_20261210` y `.cfg.bak_20261210b`).
 - Prueba de memoria (10/12/2026): apartados `update/9 Project Glass` y `update/4 Higher Resolution Misc Pack`
   en `_desactivados/prueba_texturas_20261210/` (con `DLSS-IV_antes.log` de la partida anterior para comparar).
+- Contador de FPS y estadisticas de memoria apagados otra vez (10/12/2026).
