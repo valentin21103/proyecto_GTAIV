@@ -46,3 +46,7 @@ espera 2,5 s por si la abre el juego.
   drive-by, control policial, vagabundo borracho). Estan en `_desactivados/scripts_drogas_robos_20261210/`
   con sus carpetas y datos; para volver a usarlos se mueven de nuevo a `scripts/`.
 - `plugins/GTAIV.EFLC.FusionFix.cfg`: FpsLimitPreset 0 -> 5 (tope de 60). Copia en `.bak_20261210`.
+- `dxvk.conf` (nuevo, en la carpeta del juego): `d3d9.presentInterval = 0` fuerza el VSync apagado
+  (con VSync y menos de 60 FPS el juego alternaba cuadros de 1/60 y 2/60 s). Para volver: renombrarlo.
+- Diagnostico de memoria de streaming (temporal): `DisplayFpsCounter = 1` en el .cfg y
+  `DisplayMemoryStats = 1` en `plugins/GTAIV.EFLC.FusionFix.ini` (copias `.bak_20261210` y `.cfg.bak_20261210b`).
