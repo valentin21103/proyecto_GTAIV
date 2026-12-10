@@ -39,3 +39,10 @@ agrega patrulleros de TBoGT (police3, police4, policew) que el juego reconoce co
 "Pulsa E...") pero que no tienen computadora: la E no hacia nada. VidaNiko la abre igual que el juego
 (`START_NEW_SCRIPT("policetest", 1024)`, auto parado, derecho y en 4 ruedas); en los 6 modelos originales
 espera 2,5 s por si la abre el juego.
+
+## 10/12/2026 - rendimiento
+- Apartados (no borrados) los mods de drogas y robos que no se usan: Pusher (venta de drogas), GreetTauntRob
+  (saludar/insultar/robar, atado a Pusher) y DynamicScenarios (robo de camion de caudales, venta de drogas,
+  drive-by, control policial, vagabundo borracho). Estan en `_desactivados/scripts_drogas_robos_20261210/`
+  con sus carpetas y datos; para volver a usarlos se mueven de nuevo a `scripts/`.
+- `plugins/GTAIV.EFLC.FusionFix.cfg`: FpsLimitPreset 0 -> 5 (tope de 60). Copia en `.bak_20261210`.
